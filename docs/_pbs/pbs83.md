@@ -360,9 +360,9 @@ We can convert this card group into a card deck by simply changing `card-group` 
 
 This challenge aims to draw together many of the topics we’ve recently covered into a single real world example.
 
-The website [exchangeratesapi.io](https://exchangeratesapi.io/) makes a list of currency exchange rates published by the European Central Bank (ECB) available via a JSON web service.
+The website [allratestoday.com](https://allratestoday.com/migrate/) makes a list of currency exchange rates published by the European Central Bank (ECB) available via a JSON web service. (This challenge originally used [exchangeratesapi.io](https://exchangeratesapi.io/), which now needs an API key. This service returns the same JSON structure without one.)
 
-When you send a GET request to the URL `https://api.exchangeratesapi.io/latest`, you’ll get back a JSON string representing the current exchange rates between the Euro and a number of major world currencies. Here’s a sample of the kind of data the web service returns:
+When you send a GET request to the URL `https://allratestoday.com/api/compat/exchangeratesapi/latest`, you’ll get back a JSON string representing the current exchange rates between the Euro and a number of major world currencies. Here’s a sample of the kind of data the web service returns:
 
 ```javascript
 {
@@ -407,7 +407,7 @@ When you send a GET request to the URL `https://api.exchangeratesapi.io/latest`,
 
 The currencies are all represented using their [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) currency codes. You’ll find [a full list of all codes here](https://www.xe.com/de/iso4217.php).
 
-Although the web service defaults to showing rates relative to the Euro (`base = "EUR"`), it can show the rates relative to any supported currency by passing the three letter code for the desired currency as an HTTP query parameter named `base`. For example, the URL `https://api.exchangeratesapi.io/latest?base=USD` gives the rates relative to the US dollar.
+Although the web service defaults to showing rates relative to the Euro (`base = "EUR"`), it can show the rates relative to any supported currency by passing the three letter code for the desired currency as an HTTP query parameter named `base`. For example, the URL `https://allratestoday.com/api/compat/exchangeratesapi/latest?base=USD` gives the rates relative to the US dollar.
 
 Using this web service, create a collection of Cards showing the exchange rate relative to a collection of currencies of your choosing against another collection of currencies of your choosing. You should show at least three cards, and each card should show at least 5 rates.
 
