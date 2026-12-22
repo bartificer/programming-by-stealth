@@ -81,12 +81,6 @@ var CURRENCIES = { // a dictionary of currency data indexed by code
 		defaultDisplay: true,
 		decimalDigits: 2
 	},
-	RUB: {
-		name: 'Russian Ruble',
-		symbol: '₽',
-		icon: '<i class="fas fa-ruble-sign"></i>',
-		decimalDigits: 2
-	},
 	SGD: {
 		name: 'Singapore Dollar',
 		symbol: '$',
@@ -109,4 +103,4 @@ var CURRENCIES = { // a dictionary of currency data indexed by code
 	}
 };
 var SORTED_CURRENCY_CODES = Object.keys(CURRENCIES).sort();
-var CURRENCY_API_URL = 'https://api.exchangeratesapi.io/latest';
+var CURRENCY_API_URL = 'https://allratestoday.com/api/compat/exchangeratesapi/latest';

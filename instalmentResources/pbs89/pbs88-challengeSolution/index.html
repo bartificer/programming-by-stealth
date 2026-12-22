@@ -77,7 +77,7 @@
 	</div>
 	<div class="row">
 		<div class="col text-center text-muted">
-			<small>Currency data from <a href="https://exchangeratesapi.io/" target="_blank" rel="noopener">exchangeratesapi.io</a></small>
+			<small>Currency data from <a href="https://allratestoday.com/" target="_blank" rel="noopener">allratestoday.com</a></small>
 		</div>
 	</div>
 </main>
@@ -169,11 +169,6 @@
 			icon: '<i class="fas fa-dollar-sign"></i>',
 			defaultDisplay: true
 		},
-		RUB: {
-			name: 'Russian Ruble',
-			symbol: '₽',
-			icon: '<i class="fas fa-ruble-sign"></i>'
-		},
 		SGD: {
 			name: 'Singapore Dollar',
 			symbol: '$',
@@ -193,7 +188,7 @@
 		}
 	};
 	var SORTED_CURRENCY_CODES = Object.keys(CURRENCIES).sort();
-	var CURRENCY_API_URL = 'https://api.exchangeratesapi.io/latest';
+	var CURRENCY_API_URL = 'https://allratestoday.com/api/compat/exchangeratesapi/latest';
 	
 	// globally scoped helper variables
 	var TEMPLATES = {
